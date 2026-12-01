@@ -343,6 +343,17 @@ a { color: inherit; }
   text-transform: none;
 }
 
+.page-hero { min-height: min(72vh, 40rem); }
+
+.page-hero .hero-copy { padding-bottom: 3.2rem; }
+
+.page-hero .hero-copy h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 6.6vw, 5.5rem);
+}
+
+.page-hero + .wrap { padding-top: clamp(2.4rem, 5vw, 4rem); }
+
 .hero-copy h1 em {
   font-style: italic;
   font-weight: 500;
@@ -524,8 +535,7 @@ a { color: inherit; }
   display: block;
   width: 100%;
   height: auto;
-  background: #efe4d0;
-  box-shadow: 0 0 0 1px rgba(28, 22, 18, 0.14);
+  background: #1c1612;
 }
 
 .feature-card img {
@@ -620,31 +630,74 @@ a { color: inherit; }
 }
 
 .package-card {
+  --wash: rgba(113, 134, 154, 0.5);
   position: relative;
   display: flex;
   flex-direction: column;
-  border: 1px solid rgba(28, 22, 18, 0.22);
-  background: transparent;
+  justify-content: flex-end;
+  min-height: 36rem;
+  padding: 1.35rem 1.25rem 1.4rem;
+  border: 0;
+  color: #f6f0e6;
+  background-color: #1c1612;
+  background-position: center 30%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  isolation: isolate;
   min-width: 0;
 }
 
-.package-card.is-popular {
-  border-color: rgba(28, 22, 18, 0.45);
-  box-shadow: 0 0 0 4px rgba(135, 148, 119, 0.55);
+.package-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    linear-gradient(180deg, rgba(28, 22, 18, 0.12) 0%, rgba(28, 22, 18, 0.12) 38%, rgba(18, 14, 12, 0.78) 68%, rgba(12, 10, 8, 0.94) 100%),
+    linear-gradient(to top, var(--wash), transparent 42%);
+}
+
+.package-card[data-package="essential"] {
+  --wash: rgba(113, 134, 154, 0.62);
+  background-image: url("../images/packages/essential-bg.jpg");
+  background-image: image-set(
+    url("../images/packages/essential-bg.webp") type("image/webp"),
+    url("../images/packages/essential-bg.jpg") type("image/jpeg")
+  );
+  background-position: center 42%;
+}
+
+.package-card[data-package="signature"] {
+  --wash: rgba(135, 148, 119, 0.62);
+  background-image: url("../images/packages/signature-bg.jpg");
+  background-image: image-set(
+    url("../images/packages/signature-bg.webp") type("image/webp"),
+    url("../images/packages/signature-bg.jpg") type("image/jpeg")
+  );
+  background-position: center 18%;
+}
+
+.package-card[data-package="premier"] {
+  --wash: rgba(197, 164, 109, 0.55);
+  background-image: url("../images/packages/premier-bg.jpg");
+  background-image: image-set(
+    url("../images/packages/premier-bg.webp") type("image/webp"),
+    url("../images/packages/premier-bg.jpg") type("image/jpeg")
+  );
+  background-position: center 28%;
 }
 
 .popular-flag {
   position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  margin: 0;
+  top: 1rem;
+  left: 1.15rem;
   z-index: 2;
-  background: var(--cream);
-  color: var(--ink);
-  border: 1px solid var(--ink);
-  border-top: 3px solid var(--sage);
-  padding: 0.38rem 0.7rem;
+  margin: 0;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  padding: 0.4rem 0.65rem;
   font-size: 0.68rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -653,25 +706,33 @@ a { color: inherit; }
   white-space: nowrap;
 }
 
-.package-band { padding: 1.25rem 1rem 1.05rem; text-align: center; }
+.package-band,
+.package-body { position: relative; z-index: 1; }
 
-.package-card[data-package="essential"] .package-band { background: var(--slate); }
-.package-card[data-package="signature"] .package-band { background: var(--sage); }
-.package-card[data-package="premier"] .package-band { background: var(--champagne); }
+.package-band { padding: 0 0 0.35rem; text-align: left; }
 
 .package-band h2,
 .package-band h3 {
   margin: 0;
-  color: var(--ink);
-  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
-  letter-spacing: 0.12em;
+  color: #fff;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  letter-spacing: -0.02em;
+  text-transform: none;
+  line-height: 1;
 }
 
 .package-body {
   display: flex;
   flex-direction: column;
-  flex: 1;
-  padding: 1.2rem 1.2rem 1.35rem;
+  flex: 0 0 auto;
+  padding: 0;
+}
+
+.package-card .text-link {
+  color: #fff;
+  text-decoration-color: rgba(255, 255, 255, 0.55);
 }
 
 .package-price { margin: 0 0 0.9rem; }
@@ -687,9 +748,11 @@ a { color: inherit; }
 .package-price .duration {
   display: block;
   margin-top: 0.25rem;
-  color: var(--muted);
+  color: rgba(246, 240, 230, 0.82);
   font-size: 0.95rem;
 }
+
+.package-card .amount { color: #fff; }
 
 .package-body ul {
   margin: 0;
@@ -711,7 +774,7 @@ a { color: inherit; }
   top: 0.78em;
   width: 0.4rem;
   height: 1px;
-  background: var(--ink);
+  background: rgba(246, 240, 230, 0.8);
 }
 
 .package-actions {
@@ -1034,16 +1097,17 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   grid-template-areas:
-    "photoA copyA"
+    "copyA copyA"
     "copyB photoB";
-  gap: 2.5rem 2.75rem;
+  gap: 2.2rem 2.75rem;
   align-items: start;
 }
 
-.about-photo-a { grid-area: photoA; }
-.about-copy-a { grid-area: copyA; }
-.about-copy-b { grid-area: copyB; align-self: center; }
+.about-copy-a { grid-area: copyA; max-width: 40rem; }
+.about-copy-b { grid-area: copyB; align-self: end; }
 .about-photo-b { grid-area: photoB; }
+
+.about-photo-b img { display: block; width: 100%; height: auto; }
 
 .about-copy-a p:last-child,
 .about-copy-b p:last-child { margin-bottom: 0; }
@@ -1182,14 +1246,16 @@ address { font-style: normal; margin: 0 0 0.4rem; }
   .addon-grid { grid-template-columns: repeat(2, 1fr); }
 
   .footer-grid,
-  .about-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
   .about-stagger {
     grid-template-columns: 1fr;
     grid-template-areas:
-      "photoA"
       "copyA"
-      "copyB"
-      "photoB";
+      "photoB"
+      "copyB";
   }
 
   .footer-grid {

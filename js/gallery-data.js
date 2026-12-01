@@ -8,8 +8,8 @@ window.GALLERY = [
     webp: "images/portfolio/moments/rialto-street.webp",
     alt: "People walking on the street at dusk beneath the lit marquee of the Rialto theater.",
     category: "moments",
-    width: 1616,
-    height: 1080,
+    width: 2424,
+    height: 1620,
     featured: false
   },
   {
@@ -17,8 +17,8 @@ window.GALLERY = [
     webp: "images/portfolio/moments/drinks-photobooth.webp",
     alt: "Two iced drinks on a marble table, with strips of photo-booth pictures beside them.",
     category: "moments",
-    width: 1616,
-    height: 1080,
+    width: 2424,
+    height: 1620,
     featured: true
   },
   {
@@ -26,8 +26,8 @@ window.GALLERY = [
     webp: "images/portfolio/moments/cafe-revy.webp",
     alt: "Drinks on a table at Cafe Revy, with a person blurred in the background.",
     category: "moments",
-    width: 1080,
-    height: 1616,
+    width: 1620,
+    height: 2424,
     featured: true
   },
   {
@@ -35,8 +35,8 @@ window.GALLERY = [
     webp: "images/portfolio/moments/drinks-topdown.webp",
     alt: "Top-down view of a matcha drink and a cream-colored drink on marble.",
     category: "moments",
-    width: 1616,
-    height: 1080,
+    width: 2424,
+    height: 1620,
     featured: true
   },
   {

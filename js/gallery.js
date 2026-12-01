@@ -22,9 +22,14 @@
         width: Number(item.width) || 1000,
         height: Number(item.height) || 1250,
         featured: Boolean(item.featured),
+        placeholder: Boolean(item.placeholder),
         caption: item.caption ? String(item.caption) : LABELS[item.category]
       };
     });
+  }
+
+  function photographs() {
+    return items().filter(function (item) { return !item.placeholder; });
   }
 
   function makePicture(item, lazy) {
@@ -48,25 +53,15 @@
   function renderFeatured() {
     var root = document.getElementById("feature-grid");
     if (!root) return;
-    var chosen = items().filter(function (item) { return item.featured; });
+    var chosen = photographs();
     root.replaceChildren();
-    if (!chosen.length) {
-      var empty = document.createElement("p");
-      empty.textContent = "Mark a few photographs as featured in js/gallery-data.js to show them here.";
-      root.appendChild(empty);
-      return;
-    }
     chosen.forEach(function (item) {
       var card = document.createElement("li");
       card.className = "feature-card";
       var link = document.createElement("a");
-      link.href = "portfolio.html#" + item.category;
+      link.href = "portfolio.html";
       link.appendChild(makePicture(item, true));
-      var caption = document.createElement("p");
-      caption.className = "feature-label";
-      caption.textContent = item.caption;
       card.appendChild(link);
-      card.appendChild(caption);
       root.appendChild(card);
     });
   }
@@ -76,7 +71,7 @@
     var dialog = document.getElementById("lightbox");
     if (!grid || !dialog) return;
 
-    var all = items();
+    var all = photographs();
     var visible = all.slice();
     var index = 0;
     var lastOpener = null;
@@ -105,12 +100,6 @@
 
     function render() {
       grid.replaceChildren();
-      if (!visible.length) {
-        var empty = document.createElement("p");
-        empty.textContent = "No photographs in this category yet.";
-        grid.appendChild(empty);
-        return;
-      }
       visible.forEach(function (item, itemIndex) {
         var figure = document.createElement("figure");
         figure.className = "gallery-item";
@@ -119,11 +108,7 @@
         button.className = "gallery-open";
         button.appendChild(makePicture(item, true));
         button.addEventListener("click", function () { openAt(itemIndex, button); });
-        var tag = document.createElement("figcaption");
-        tag.className = "shot-tag";
-        tag.textContent = LABELS[item.category];
         figure.appendChild(button);
-        figure.appendChild(tag);
         grid.appendChild(figure);
       });
     }
@@ -189,8 +174,19 @@
       else show(index - 1);
     }, { passive: true });
 
+    var counts = {};
+    all.forEach(function (item) {
+      counts[item.category] = (counts[item.category] || 0) + 1;
+    });
+    document.querySelectorAll(".filter").forEach(function (button) {
+      var id = button.getAttribute("data-filter");
+      if (id !== "all" && !counts[id]) button.hidden = true;
+    });
+    var filterBar = document.querySelector(".filters");
+    if (filterBar && Object.keys(counts).length < 2) filterBar.hidden = true;
+
     var hash = (window.location.hash || "").replace("#", "");
-    setFilter(FILTERS.indexOf(hash) >= 0 ? hash : "all", false);
+    setFilter(counts[hash] ? hash : "all", false);
   }
 
   renderFeatured();

@@ -1,29 +1,7 @@
-/**
- * EDIT: Portfolio photographs.
- *
- * How to add a real photograph:
- * 1. Save the file in images/portfolio/portraits, images/portfolio/couples,
- *    or images/portfolio/families. WebP or JPEG is a good choice.
- * 2. Copy an entry below, point src at your file, and write a real alt
- *    description of what is in the photograph.
- * 3. Set width and height to the file's pixel size.
- * 4. Set featured to true to show it on the home page (keep this to a few).
- * 5. Delete the placeholder entry you are replacing, and delete its file
- *    under images/portfolio/ once you no longer need it.
- *
- * category must be "moments", "portraits", "couples", or "families".
- * Images keep their own shape in the grid. webp is optional.
- *
- * Example:
- * {
- *   src: "images/portfolio/portraits/evening-walk.webp",
- *   alt: "Two people walking side by side on a shaded path",
- *   category: "portraits",
- *   width: 1600,
- *   height: 2000,
- *   featured: false
- * }
- */
+/* Photographs shown on the site.
+   Set placeholder: true to keep a file in this list without showing it.
+   category: "moments", "portraits", "couples", or "families".
+*/
 window.GALLERY = [
   {
     src: "images/portfolio/moments/rialto-street.jpg",
@@ -63,130 +41,146 @@ window.GALLERY = [
   },
   {
     src: "images/portfolio/portraits/portrait-01.svg",
-    alt: "Placeholder for the Portraits gallery, image 1. Your photo here.",
+    alt: "Portrait photograph 1.",
     category: "portraits",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/portraits/portrait-02.svg",
-    alt: "Placeholder for the Portraits gallery, image 2. Your photo here.",
+    alt: "Portrait photograph 2.",
     category: "portraits",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/portraits/portrait-03.svg",
-    alt: "Placeholder for the Portraits gallery, image 3. Your photo here.",
+    alt: "Portrait photograph 3.",
     category: "portraits",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/portraits/portrait-04.svg",
-    alt: "Placeholder for the Portraits gallery, image 4. Your photo here.",
+    alt: "Portrait photograph 4.",
     category: "portraits",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/portraits/portrait-05.svg",
-    alt: "Placeholder for the Portraits gallery, image 5. Your photo here.",
+    alt: "Portrait photograph 5.",
     category: "portraits",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/portraits/portrait-06.svg",
-    alt: "Placeholder for the Portraits gallery, image 6. Your photo here.",
+    alt: "Portrait photograph 6.",
     category: "portraits",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/couples/couple-01.svg",
-    alt: "Placeholder for the Couples gallery, image 1. Your photo here.",
+    alt: "Couple photograph 1.",
     category: "couples",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/couples/couple-02.svg",
-    alt: "Placeholder for the Couples gallery, image 2. Your photo here.",
+    alt: "Couple photograph 2.",
     category: "couples",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/couples/couple-03.svg",
-    alt: "Placeholder for the Couples gallery, image 3. Your photo here.",
+    alt: "Couple photograph 3.",
     category: "couples",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/couples/couple-04.svg",
-    alt: "Placeholder for the Couples gallery, image 4. Your photo here.",
+    alt: "Couple photograph 4.",
     category: "couples",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/couples/couple-05.svg",
-    alt: "Placeholder for the Couples gallery, image 5. Your photo here.",
+    alt: "Couple photograph 5.",
     category: "couples",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/families/family-01.svg",
-    alt: "Placeholder for the Families gallery, image 1. Your photo here.",
+    alt: "Family photograph 1.",
     category: "families",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/families/family-02.svg",
-    alt: "Placeholder for the Families gallery, image 2. Your photo here.",
+    alt: "Family photograph 2.",
     category: "families",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/families/family-03.svg",
-    alt: "Placeholder for the Families gallery, image 3. Your photo here.",
+    alt: "Family photograph 3.",
     category: "families",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/families/family-04.svg",
-    alt: "Placeholder for the Families gallery, image 4. Your photo here.",
+    alt: "Family photograph 4.",
     category: "families",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
   {
     src: "images/portfolio/families/family-05.svg",
-    alt: "Placeholder for the Families gallery, image 5. Your photo here.",
+    alt: "Family photograph 5.",
     category: "families",
     width: 1000,
     height: 1250,
-    featured: false
+    featured: false,
+    placeholder: true
   },
 ];

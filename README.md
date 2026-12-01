@@ -17,12 +17,12 @@ Any static file server works. Opening `index.html` directly can work too, but a 
 ## What is already filled in
 
 - The name, the line “real photos. real memories.”, the email `realbyrex@gmail.com`, and the social profiles (`realbyrexj`).
-- Session packages and the additional-photograph prices, copied as given.
+- Session packages stay Essential $250, Signature $425, and Premier $600. Additional photographs are 5 for $70, 10 for $130, 20 for $240, and 30 for $330.
 - The booking steps: consultation first, session afterward.
-- The Rialto street photograph is the home hero (`images/hero/rialto-street.jpg` and `.webp`). The same frame, the Cafe Revy portrait, and the two drink photographs are in Moments. The three cafe and drink frames are featured on the home page. Each has a JPEG and a WebP.
+- The Rialto street photograph is the home hero (`images/hero/rialto-street.jpg` and `.webp`). That frame, the Cafe Revy photograph, and the two drink photographs are the portfolio, and they fill the home showcase. Each has a JPEG and a WebP.
 - Rex’s portrait is on About Me (`images/about/rex.jpg` and `.webp`), with his own introduction and “The experience.”
 - The FAQ is Rex’s questions, grouped by booking, sessions, packages, and delivery.
-- Portraits, Couples, and Families are still labeled placeholders that say “Your photo here.”
+- Portrait, couple, and family files are still in `images/portfolio/`, marked `placeholder: true` in `js/gallery-data.js`, and are not shown. Set `placeholder` to false, or remove that line, when a real photograph replaces one.
 - The consultation calendar is `https://calendly.com/realbyrex`, set in `js/config.js`. The Booking page embeds it and also links out to it.
 
 ## Replace a photograph
@@ -53,7 +53,7 @@ The portfolio is driven by one list: `js/gallery-data.js`.
 - `category` must be `"moments"`, `"portraits"`, `"couples"`, or `"families"`.
 - `alt` should describe what is actually in the photograph. Do not leave “Your photo here” on a real picture.
 - `width` and `height` are the pixel size of the file you saved.
-- `featured: true` puts it on the home page. Keep that to a few photographs.
+- Every photograph that is not marked `placeholder: true` appears in the portfolio and on the home showcase.
 - `webp` is optional. If you only have a JPEG, omit that line.
 - Delete the placeholder entry, and the placeholder file, once a real photograph takes its place.
 
@@ -82,19 +82,16 @@ calendlyUrl: "https://calendly.com/realbyrex",
 
 in `js/config.js`. The Booking page embeds that calendar and shows a button that opens the same link in a new tab. The email address stays on the page as well.
 
-To point the calendar somewhere else, replace that URL with another full `https://calendly.com/…` link. An empty string shows the “Scheduling calendar coming soon” panel instead. The site does not invent appointment times.
+To point the calendar somewhere else, replace that URL with another full `https://calendly.com/…` link. If the link is missing, the booking page tells the visitor to use email. The site does not invent appointment times.
 
 ## Edit the words
 
-Search the HTML files for `EDIT:` comments if you want to change the home introduction.
-
 | What to write | Where |
 | --- | --- |
-| Home introduction | `index.html`, the paragraphs marked EDIT |
+| Home | `index.html` — hero, photograph grid, package list, and the three session lines |
 | About Me | `about.html` — Rex’s own introduction and “The experience” |
 | FAQ | `faq.html` — grouped questions in his wording |
-| Package price or inclusion | `packages.html`. The FAQ points people to that page rather than listing every price. |
-| Portfolio note about placeholders | `portfolio.html` — delete that sentence once the placeholder galleries are gone |
+| Package price or inclusion | `packages.html`, including the additional-photograph table |
 
 Do not add benefits that are not part of the package. Creative direction is not an inclusion. There is no cart and no checkout. “Book a consultation” only opens the booking page.
 

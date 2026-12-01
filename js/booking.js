@@ -21,18 +21,10 @@
     panel.className = "scheduler-placeholder";
     panel.setAttribute("data-scheduler-state", reason === "invalid" ? "invalid" : "placeholder");
     panel.setAttribute("role", "status");
-    var tag = document.createElement("p");
-    tag.className = "placeholder-tag";
-    tag.textContent = "Placeholder";
     var title = document.createElement("h3");
     var copy = document.createElement("p");
-    if (reason === "invalid") {
-      title.textContent = "Check the calendar link";
-      copy.textContent = "The address in js/config.js is not a Calendly link, so no calendar is shown. Use a full https://calendly.com/… URL, or leave it empty until you have one.";
-    } else {
-      title.textContent = "Scheduling calendar coming soon";
-      copy.textContent = "The consultation calendar will appear in this panel after a Calendly link is added. Until then, write by email.";
-    }
+    title.textContent = "Calendar unavailable";
+    copy.textContent = "Use the button above, or write by email.";
     var email = (window.SITE && window.SITE.email) || "realbyrex@gmail.com";
     var line = document.createElement("p");
     var link = document.createElement("a");
@@ -40,7 +32,6 @@
     link.textContent = email;
     link.setAttribute("data-email-text", "true");
     line.appendChild(link);
-    panel.appendChild(tag);
     panel.appendChild(title);
     panel.appendChild(copy);
     panel.appendChild(line);

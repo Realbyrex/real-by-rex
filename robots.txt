@@ -1,0 +1,6 @@
+# Review period: keep the site out of search results until launch.
+# On January 1, replace this file with:
+# User-agent: *
+# Allow: /
+User-agent: *
+Disallow: /

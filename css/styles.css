@@ -307,6 +307,15 @@ a { color: inherit; }
   object-position: center 28%;
 }
 
+.hero:not(.page-hero) .hero-media {
+  overflow: hidden;
+}
+
+.hero:not(.page-hero) .hero-media img {
+  transform: scale(1.06);
+  filter: blur(3px);
+}
+
 .hero-media::after {
   content: "";
   position: absolute;
@@ -685,7 +694,8 @@ a { color: inherit; }
     url("../images/packages/premier-bg.webp") type("image/webp"),
     url("../images/packages/premier-bg.jpg") type("image/jpeg")
   );
-  background-position: center 28%;
+  background-size: auto 175%;
+  background-position: center 92%;
 }
 
 .popular-flag {
@@ -1093,21 +1103,24 @@ a { color: inherit; }
   line-height: 1.4;
 }
 
-.about-stagger {
+.about-balance {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-areas:
-    "copyA copyA"
-    "copyB photoB";
-  gap: 2.2rem 2.75rem;
-  align-items: start;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 2rem 3rem;
+  align-items: stretch;
 }
 
-.about-copy-a { grid-area: copyA; max-width: 40rem; }
-.about-copy-b { grid-area: copyB; align-self: end; }
-.about-photo-b { grid-area: photoB; }
+.about-balance .about-copy p:last-child { margin-bottom: 0; }
 
-.about-photo-b img { display: block; width: 100%; height: auto; }
+.about-balance figure { margin: 0; min-height: 100%; }
+
+.about-balance img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
 
 .about-copy-a p:last-child,
 .about-copy-b p:last-child { margin-bottom: 0; }
@@ -1250,12 +1263,13 @@ address { font-style: normal; margin: 0 0 0.4rem; }
     grid-template-columns: 1fr;
   }
 
-  .about-stagger {
+  .about-balance {
     grid-template-columns: 1fr;
-    grid-template-areas:
-      "copyA"
-      "photoB"
-      "copyB";
+  }
+
+  .about-balance img {
+    height: auto;
+    aspect-ratio: 4 / 5;
   }
 
   .footer-grid {

@@ -19,43 +19,37 @@ Any static file server works. Opening `index.html` directly can work too, but a 
 - The name, the line “real photos. real memories.”, the email `realbyrex@gmail.com`, and the social profiles (`realbyrexj`).
 - Session packages stay Essential $250, Signature $425, and Premier $600. Additional photographs are 5 for $70, 10 for $130, 20 for $240, and 30 for $330.
 - The booking steps: consultation first, session afterward.
-- The Rialto street photograph is the home hero (`images/hero/rialto-street.jpg` and `.webp`). That frame, the Cafe Revy photograph, and the two drink photographs are the portfolio, and they fill the home showcase. Each has a JPEG and a WebP.
-- Rex’s portrait is on About Me (`images/about/rex.jpg` and `.webp`), with his own introduction and “The experience.”
+- The Rialto street photograph is the home hero (`images/hero/rialto-street.jpg` and `.webp`). The gallery is the photographs listed in `js/gallery-data.js`, and those same frames fill the home showcase. Each has a JPEG and a WebP.
+- Rex’s portrait is on About Me (`images/about/rex.jpg` and `.webp`), with his own introduction. The shoreline photograph sits beside that text.
 - The FAQ is Rex’s questions, grouped by booking, sessions, packages, and delivery.
-- Portrait, couple, and family files are still in `images/portfolio/`, marked `placeholder: true` in `js/gallery-data.js`, and are not shown. Set `placeholder` to false, or remove that line, when a real photograph replaces one.
 - The consultation calendar is `https://calendly.com/realbyrex`, set in `js/config.js`. The Booking page embeds it and also links out to it.
 
 ## Replace a photograph
 
 The portfolio is driven by one list: `js/gallery-data.js`.
 
-1. Save the new file in the matching folder:
-   - `images/portfolio/moments/`
-   - `images/portfolio/portraits/`
-   - `images/portfolio/couples/`
-   - `images/portfolio/families/`
+1. Save the new file in `images/portfolio/moments/`.
 2. Use a WebP and a JPEG of the same picture when you can. A long edge around 1600 pixels is enough for the grid. The hero can be wider, around 2000–2400 pixels.
 3. Add or edit an entry in `window.GALLERY`:
 
 ```js
 {
-  src: "images/portfolio/portraits/evening-walk.jpg",
-  webp: "images/portfolio/portraits/evening-walk.webp",
+  src: "images/portfolio/moments/evening-walk.jpg",
+  webp: "images/portfolio/moments/evening-walk.webp",
   alt: "Two people walking side by side on a shaded path",
   caption: "Evening walk",
-  category: "portraits",
+  category: "moments",
   width: 1200,
   height: 1600,
   featured: false
 }
 ```
 
-- `category` must be `"moments"`, `"portraits"`, `"couples"`, or `"families"`.
-- `alt` should describe what is actually in the photograph. Do not leave “Your photo here” on a real picture.
+- `category` is `"moments"`.
+- `alt` should describe what is actually in the photograph.
 - `width` and `height` are the pixel size of the file you saved.
-- Every photograph that is not marked `placeholder: true` appears in the portfolio and on the home showcase.
+- Each entry appears in the gallery and on the home showcase.
 - `webp` is optional. If you only have a JPEG, omit that line.
-- Delete the placeholder entry, and the placeholder file, once a real photograph takes its place.
 
 ### Home hero
 
@@ -88,8 +82,8 @@ To point the calendar somewhere else, replace that URL with another full `https:
 
 | What to write | Where |
 | --- | --- |
-| Home | `index.html` — hero, photograph grid, package list, and the three session lines |
-| About Me | `about.html` — Rex’s own introduction and “The experience” |
+| Home | `index.html` — hero, gallery, and package list |
+| About Me | `about.html` — Rex’s own introduction |
 | FAQ | `faq.html` — grouped questions in his wording |
 | Package price or inclusion | `packages.html`, including the additional-photograph table |
 
@@ -150,9 +144,6 @@ Create a Pages project from the repository. Leave the build command empty. Set t
 
 ## Still to supply
 
-Rex still needs to add:
-
-- Real photographs for Portraits, Couples, and Families, plus alt text in `js/gallery-data.js`
-- Optional: a public site URL in the social-preview tags, and a replacement for `images/og.png` if a photograph should be used when the link is shared
+Optional later: a public site URL in the social-preview tags, and a replacement for `images/og.png` if a photograph should be used when the link is shared.
 
 Nothing here charges a client, stores a payment, or pretends a calendar booking already exists.

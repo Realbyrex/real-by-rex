@@ -2,12 +2,9 @@
    Photographs come from js/gallery-data.js. */
 (function () {
   var LABELS = {
-    moments: "Moments",
-    portraits: "Portraits",
-    couples: "Couples",
-    families: "Families"
+    moments: "Moments"
   };
-  var FILTERS = ["all", "moments", "portraits", "couples", "families"];
+  var FILTERS = ["all", "moments"];
 
   function items() {
     var source = Array.isArray(window.GALLERY) ? window.GALLERY : [];

@@ -46,5 +46,14 @@ window.GALLERY = [
     width: 1500,
     height: 2173,
     featured: true
+  },
+  {
+    src: "images/portfolio/moments/packages-hero-car.jpg",
+    webp: "images/portfolio/moments/packages-hero-car.webp",
+    alt: "A silver car at sunset, with palm trees and mountains behind it.",
+    category: "moments",
+    width: 1500,
+    height: 2053,
+    featured: true
   }
 ];

@@ -694,8 +694,9 @@ a { color: inherit; }
     url("../images/packages/premier-bg.webp") type("image/webp"),
     url("../images/packages/premier-bg.jpg") type("image/jpeg")
   );
-  background-size: auto 175%;
-  background-position: center 92%;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: center top;
 }
 
 .popular-flag {

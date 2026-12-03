@@ -53,6 +53,15 @@ window.GALLERY = [
     home: 4
   },
   {
+    src: "images/portfolio/moments/gallery-moss-walkway.jpg",
+    webp: "images/portfolio/moments/gallery-moss-walkway.webp",
+    alt: "A mossy walkway leading under a vine-covered arbor.",
+    category: "moments",
+    width: 1500,
+    height: 2273,
+    featured: false
+  },
+  {
     src: "images/portfolio/moments/rex-holding-camera.jpg",
     webp: "images/portfolio/moments/rex-holding-camera.webp",
     alt: "Rex holding a camera up to his face.",

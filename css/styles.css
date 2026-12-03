@@ -581,6 +581,7 @@ a { color: inherit; }
 
 .showcase-grid .feature-card:first-child img {
   height: clamp(18rem, 46vw, 38rem);
+  object-position: center 66%;
 }
 
 .session-list {

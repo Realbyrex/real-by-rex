@@ -72,15 +72,6 @@ window.GALLERY = [
     featured: false
   },
   {
-    src: "images/portfolio/moments/gallery-tree-bark.jpg",
-    webp: "images/portfolio/moments/gallery-tree-bark.webp",
-    alt: "Peeling bark beside a path, with a person seated farther along.",
-    category: "moments",
-    width: 1500,
-    height: 2245,
-    featured: false
-  },
-  {
     src: "images/portfolio/moments/gallery-tree-bark-2.jpg",
     webp: "images/portfolio/moments/gallery-tree-bark-2.webp",
     alt: "A closer view of peeling bark, with a person seated on the path behind.",

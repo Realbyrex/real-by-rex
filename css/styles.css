@@ -316,6 +316,22 @@ a { color: inherit; }
   filter: blur(3px);
 }
 
+.hero-soft .hero-media { overflow: hidden; }
+
+.hero-soft .hero-media img {
+  transform: scale(1.05);
+  filter: blur(2.5px);
+}
+
+.hero-media img.about-hero-photo { object-position: center 22%; }
+
+.hero-media img.packages-hero-photo { object-position: center 68%; }
+
+@media (min-width: 900px) {
+  .hero-media img.about-hero-photo { object-position: center 16%; }
+  .hero-media img.packages-hero-photo { object-position: center 52%; }
+}
+
 .hero-media::after {
   content: "";
   position: absolute;

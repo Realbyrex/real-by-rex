@@ -19,6 +19,7 @@
         width: Number(item.width) || 1000,
         height: Number(item.height) || 1250,
         featured: Boolean(item.featured),
+        home: Number(item.home) || 0,
         placeholder: Boolean(item.placeholder),
         caption: item.caption ? String(item.caption) : LABELS[item.category]
       };
@@ -50,7 +51,8 @@
   function renderFeatured() {
     var root = document.getElementById("feature-grid");
     if (!root) return;
-    var chosen = photographs();
+    var chosen = photographs().filter(function (item) { return item.featured; });
+    chosen.sort(function (a, b) { return a.home - b.home; });
     root.replaceChildren();
     chosen.forEach(function (item) {
       var card = document.createElement("li");

@@ -1379,7 +1379,7 @@ address { font-style: normal; margin: 0 0 0.4rem; }
 .about-hero .hero-copy { padding: 9.5rem 0 0; }
 @media (min-width: 900px) {
   .about-hero { align-items: center; justify-items: center; }
-  .about-hero .hero-copy { width: auto; padding: 0; text-align: center; transform: translateX(13vw); }
+  .about-hero .hero-copy { width: auto; padding: 0; text-align: center; transform: translateX(6vw); }
 }
 .about-hero .hero-media { overflow: hidden; }
 .about-hero .hero-media img.about-hero-photo { filter: blur(2px) brightness(1.18) saturate(1.15) contrast(1.05); transform: scale(1.04); }

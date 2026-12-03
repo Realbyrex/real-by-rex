@@ -325,12 +325,12 @@ a { color: inherit; }
   filter: blur(2.5px);
 }
 
-.hero-media img.about-hero-photo { object-position: center 22%; }
+.hero-media img.about-hero-photo { object-position: 11% center; }
 
 .hero-media img.packages-hero-photo { object-position: center 68%; }
 
 @media (min-width: 900px) {
-  .hero-media img.about-hero-photo { object-position: center 50%; }
+  .hero-media img.about-hero-photo { object-position: center 40%; }
   .hero-media img.packages-hero-photo { object-position: center 52%; }
 }
 

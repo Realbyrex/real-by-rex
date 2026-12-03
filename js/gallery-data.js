@@ -59,15 +59,6 @@ window.GALLERY = [
     category: "moments",
     width: 1500,
     height: 2273,
-    featured: false
-  },
-  {
-    src: "images/portfolio/moments/rex-holding-camera.jpg",
-    webp: "images/portfolio/moments/rex-holding-camera.webp",
-    alt: "Rex holding a camera up to his face.",
-    category: "moments",
-    width: 1500,
-    height: 2173,
     featured: true,
     home: 5
   },

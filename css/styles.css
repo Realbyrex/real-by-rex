@@ -1376,7 +1376,7 @@ address { font-style: normal; margin: 0 0 0.4rem; }
 
 /* About header: title above Rex's head on phones, to the right of him on desktop */
 .about-hero { align-items: start; }
-.about-hero .hero-copy { padding: 2.2rem 0 0; }
+.about-hero .hero-copy { padding: 9.5rem 0 0; }
 @media (min-width: 900px) {
   .about-hero { align-items: center; justify-items: center; }
   .about-hero .hero-copy { width: auto; padding: 0; text-align: center; transform: translateX(13vw); }

@@ -318,6 +318,8 @@ a { color: inherit; }
 
 .hero-soft .hero-media { overflow: hidden; }
 
+.hero-soft .hero-media img.geese-bright { filter: blur(2.5px) brightness(1.45) saturate(1.1); }
+
 .hero-soft .hero-media img {
   transform: scale(1.05);
   filter: blur(2.5px);
@@ -328,7 +330,7 @@ a { color: inherit; }
 .hero-media img.packages-hero-photo { object-position: center 68%; }
 
 @media (min-width: 900px) {
-  .hero-media img.about-hero-photo { object-position: center 16%; }
+  .hero-media img.about-hero-photo { object-position: center 50%; }
   .hero-media img.packages-hero-photo { object-position: center 52%; }
 }
 

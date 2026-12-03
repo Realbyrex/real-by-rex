@@ -1373,3 +1373,11 @@ address { font-style: normal; margin: 0 0 0.4rem; }
   .site-nav { display: block !important; position: static !important; }
   body { background: white; }
 }
+
+/* About header: title above Rex's head on phones, to the right of him on desktop */
+.about-hero { align-items: start; }
+.about-hero .hero-copy { padding: 2.2rem 0 0; }
+@media (min-width: 900px) {
+  .about-hero { align-items: center; justify-items: end; }
+  .about-hero .hero-copy { width: auto; max-width: 46%; margin-right: 5vw; padding: 0; text-align: right; }
+}

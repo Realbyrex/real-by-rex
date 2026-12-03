@@ -19,9 +19,8 @@ window.SITE = {
   email: "realbyrex@gmail.com",
   socials: [
     { id: "instagram", name: "Instagram", href: "https://instagram.com/realbyrexj" },
-    { id: "facebook", name: "Facebook", href: "https://facebook.com/realbyrexj" },
-    { id: "tiktok", name: "TikTok", href: "https://tiktok.com/@realbyrexj" },
-    { id: "pinterest", name: "Pinterest", href: "https://pinterest.com/realbyrexj" },
-    { id: "x", name: "X", href: "https://x.com/realbyrexj" }
+    { id: "tiktok", name: "TikTok", href: "https://tiktok.com/@realbyrex" },
+    { id: "x", name: "X", href: "https://x.com/realbyrex" },
+    { id: "youtube", name: "YouTube", href: "https://youtube.com/@realbyrex" }
   ]
 };

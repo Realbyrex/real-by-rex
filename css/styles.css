@@ -1378,6 +1378,9 @@ address { font-style: normal; margin: 0 0 0.4rem; }
 .about-hero { align-items: start; }
 .about-hero .hero-copy { padding: 2.2rem 0 0; }
 @media (min-width: 900px) {
-  .about-hero { align-items: center; justify-items: end; }
-  .about-hero .hero-copy { width: auto; max-width: 46%; margin-right: 5vw; padding: 0; text-align: right; }
+  .about-hero { align-items: center; justify-items: center; }
+  .about-hero .hero-copy { width: auto; padding: 0; text-align: center; transform: translateX(13vw); }
 }
+.about-hero .hero-media img.about-hero-photo { filter: brightness(1.18) saturate(1.15) contrast(1.05); }
+.about-hero .hero-media::after { background: rgba(28, 22, 18, 0.2); }
+.about-hero .hero-copy h1 { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55); }

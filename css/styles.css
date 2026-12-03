@@ -1381,6 +1381,7 @@ address { font-style: normal; margin: 0 0 0.4rem; }
   .about-hero { align-items: center; justify-items: center; }
   .about-hero .hero-copy { width: auto; padding: 0; text-align: center; transform: translateX(13vw); }
 }
-.about-hero .hero-media img.about-hero-photo { filter: brightness(1.18) saturate(1.15) contrast(1.05); }
+.about-hero .hero-media { overflow: hidden; }
+.about-hero .hero-media img.about-hero-photo { filter: blur(2px) brightness(1.18) saturate(1.15) contrast(1.05); transform: scale(1.04); }
 .about-hero .hero-media::after { background: rgba(28, 22, 18, 0.2); }
 .about-hero .hero-copy h1 { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55); }
